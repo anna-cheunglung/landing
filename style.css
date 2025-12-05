@@ -1,0 +1,174 @@
+body {
+    background-color: #F6EFD2;  
+    color: #313647; 
+    font-family: 'PT Serif', serif; 
+    font-size: 17px;
+    line-height: 1.5; 
+    font-weight: 400; 
+    margin: 0;  
+}
+
+h1, h2, h3 {
+    font-family: 'Lato', sans-serif;
+    font-weight: 900;
+}
+
+h1 {
+    color: #803D3B;
+    letter-spacing: 1px;
+    font-size: 30px;
+    margin-top: 0px;  
+}
+
+h2 {
+    color: #697565;
+    font-size: 24px;
+    font-weight: 900;
+    margin-top: 5px;  
+    text-align: center; 
+    margin-bottom: 30px;
+}
+
+a {
+    text-decoration: none;
+    font-family: 'Lato', sans-serif;
+    color: #435663;
+    transition: color 0.3s ease;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+a:hover {
+    color: #0F2C59;
+}
+
+
+.container {
+    width: 900px; 
+    margin: 70px auto;  
+}
+
+.card {
+    background-color: white;
+    padding: 40px;  
+    border-radius: 4px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1); 
+    margin: 20px 0px; 
+    text-align: center; 
+}
+
+
+.card-banner {
+    background-image: url('images/banner.jpg');
+    background-size: cover; 
+    background-position: center;  
+    padding: 150px 50px;  
+    
+    text-align: left; 
+    color: white; 
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.6);  
+    
+    
+    margin: 20px 0; 
+}
+
+.card-banner h1 {
+    font-size: 55px;
+    font-weight: 900; 
+    color: white;
+
+    font-family: 'Lora', serif; 
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.card-banner p {
+    font-size: 24px;
+    font-weight: 400; 
+    margin-bottom: 30px;  
+    color: white;
+}
+
+
+.btn-primary {
+    background-color: #435663;  
+    color: white;
+    padding: 15px 30px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-transform: uppercase;
+    display: inline-block;  
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);  
+    transition: all 0.3s ease;
+    
+    text-decoration: none;  
+}
+
+.btn-primary:hover {
+    background-color: #0F2C59;  
+    transform: scale(1.05); 
+}
+
+
+.cards-grid {
+    display: grid;  
+    grid-template-columns: 1fr 1fr 1fr; 
+    grid-gap: 20px; 
+    text-align: center; 
+}
+
+
+.card-trip {
+    background-color: white;
+    padding: 15px;
+    border-radius: 4px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+    
+}
+
+.card-trip-img {
+    width: 100%;  
+    height: 150px;  
+    object-fit: cover;
+    border-radius: 4px; 
+    margin-bottom: 10px;
+}
+
+.card-trip h3 {
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.card-trip p {
+    font-size: 14px;
+    color: #697565;
+}
+
+
+/* --- NOUVEAUX STYLES POUR L'INTÉGRATION TYPEFORM --- */
+
+/* Conteneur principal qui remplace l'ancienne footer-card */
+.typeform-section {
+    /* Utilise la même couleur de fond que le body */
+    background-color: #F6EFD2; 
+    padding: 70px 20px 40px; 
+    text-align: center;
+}
+
+/* Le conteneur intérieur qui centre le formulaire et lui donne une apparence 'carte' */
+.typeform-widget-container {
+    max-width: 800px;
+    margin: 20px auto;
+    border-radius: 4px; /* Reprend le border-radius des autres éléments */
+    background-color: white; /* Fond blanc comme les autres cartes */
+    padding: 30px; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden; 
+}
+
+/* Le widget Typeform lui-même (la hauteur est définie en inline dans le HTML) */
+.typeform-widget {
+    /* S'assurer qu'il prend toute la largeur du conteneur */
+    width: 100%;
+}
